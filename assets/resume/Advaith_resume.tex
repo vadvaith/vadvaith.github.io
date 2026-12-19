@@ -1,0 +1,157 @@
+% Resume source for Advaith Venkatsubramanian
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\hypersetup{
+  pdftitle={Advaith Venkatsubramanian - Resume},
+  pdfauthor={Advaith Venkatsubramanian}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.7in}
+\addtolength{\evensidemargin}{-0.7in}
+\addtolength{\textwidth}{1.4in}
+\addtolength{\topmargin}{-.8in}
+\addtolength{\textheight}{1.4in}
+\urlstyle{same}
+\flushbottom
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=1em
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\titlespacing*{\section}{0pt}{4pt}{9pt}
+
+\newcommand{\sectiongap}{\par\vspace{0pt plus 1fill}}
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small#1 & #2 \\
+  \end{tabular*}\vspace{-7pt}
+}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=0pt, parsep=2pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\pdfgentounicode=1
+
+\begin{document}
+\begin{center}
+  \textbf{\Huge \scshape Advaith Venkatsubramanian} \\ \vspace{1pt}
+  \small (602) 751-0672 $|$
+  \href{mailto:advaithvenkat@gmail.com}{\underline{advaithvenkat@gmail.com}} $|$
+  \href{https://linkedin.com/in/advaith-v/}{\underline{linkedin.com/in/advaith-v}} $|$
+  \href{https://github.com/vadvaith}{\underline{github.com/vadvaith}} $|$
+  \href{https://vadvaith.github.io}{\underline{vadvaith.github.io}}
+\end{center}
+
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{\textbf{AI/ML Developer \& Data Scientist} with \textbf{3+ years} taking \textbf{machine learning}, \textbf{LLM}, and \textbf{analytics} work from raw data to production. Shipped forecasting, NLP, and RAG systems used by real teams, and built financial reporting on multi-million-row datasets. Proficient in AI-native development with Claude Code and OpenAI Codex.}}
+\end{itemize}
+
+\sectiongap
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Software Engineering}{: Python, SQL, C++, R, TypeScript, Go, Bash, React, FastAPI, REST APIs, Docker, Git, CI/CD} \\
+    \textbf{Machine Learning \& Data Science}{: Scikit-learn, PyTorch, TensorFlow, XGBoost, pandas, NumPy, Statistical Modeling, Hypothesis Testing, A/B Testing, Time Series Forecasting, NLP, Computer Vision (OpenCV)} \\
+    \textbf{Generative AI}{: LLMs, RAG, Prompt Engineering, AI Agents, LangChain, LangGraph, LLM Evaluation (TruLens), Vector Databases (Pinecone, FAISS), MCP, Claude Code, OpenAI Codex} \\
+    \textbf{Data, Cloud \& Analytics}{: Snowflake, Amazon Redshift, Databricks, PostgreSQL, dbt, Airflow, Alteryx, Dataiku, MLflow, Evidently, AWS (S3, EC2, Textract), Power BI (DAX, Power Query), Microsoft Fabric, Tableau, Excel}
+  }}
+\end{itemize}
+
+\sectiongap
+\section{Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {AI \& ML Developer}{March 2025 -- Present}
+    {ASU Office of University Affairs}{Tempe, AZ}
+    \resumeItemListStart
+      \resumeItem{Automated a \textbf{6-step} content workflow by shipping a production \textbf{LLM-powered RAG assistant} with LangChain and FAISS, cutting manual entry time by \textbf{60\%} at \textbf{90\% accuracy}.}
+      \resumeItem{Built \textbf{financial KPI reporting pipelines} with \textbf{SQL} on Redshift, \textbf{Alteryx}, and \textbf{Power BI}, giving executives visibility into \textbf{2M+ budget-to-actuals rows} across \textbf{40+ cost centers} and 7 verticals.}
+      \resumeItem{Built a \textbf{conversational onboarding agent} on Ollama and Streamlit that walks new hires through onboarding and technical setup, reducing repetitive support queries by nearly \textbf{25\%}.}
+      \resumeItem{Engineered reusable \textbf{React/TypeScript} components for a \textbf{10-page internal form}, reducing render time by nearly \textbf{15\%} while resolving production bugs and improving data capture reliability.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Data Scientist}{July 2021 -- Aug. 2024}
+    {Wabtec Corporation}{Bengaluru, India}
+    \resumeItemListStart
+      \resumeItem{Productionized a \textbf{LightGBM forecasting model} in Dataiku that predicted locomotive part costs at \textbf{87\% accuracy}, surfacing the cost drivers behind purchasing decisions.}
+      \resumeItem{Replaced manual review of unstructured engineering logs with a production TF-IDF/SVM \textbf{NLP classifier} that categorizes failures by root cause, improving diagnostic accuracy by \textbf{32\%}.}
+      \resumeItem{Built an \textbf{entity-resolution ETL pipeline} that used fuzzy matching and cosine similarity to deduplicate \textbf{120K customer records}, cutting redundancy by \textbf{40\%} and processing time by \textbf{25\%}.}
+      \resumeItem{Deployed a \textbf{RESTful OCR microservice} with FastAPI, OpenCV, and AWS Textract that converts unstructured documents into structured data for analytics teams, cutting manual entry time by \textbf{30\%}.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\sectiongap
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\href{https://github.com/vadvaith/intrusion-detection}{\textbf{\underline{Intrusion Detection System}}} $|$ \emph{XGBoost, MLflow, Airflow, FastAPI, Docker, Evidently}}{}
+    \resumeItemListStart
+      \resumeItem{Tuned an \textbf{XGBoost classifier} on \textbf{125K+ highly imbalanced records}, reaching \textbf{0.94 ROC-AUC}. Deployed it as a real-time FastAPI service with automated Airflow retraining, MLflow tracking, and Evidently \textbf{drift monitoring}.}
+    \resumeItemListEnd
+  \resumeProjectHeading
+    {\href{https://github.com/shitijkarsolia/trustmed-ai}{\textbf{\underline{TrustMed AI}}} $|$ \emph{LangGraph, Pinecone, LLaMA, Chainlit, TruLens}}{}
+    \resumeItemListStart
+      \resumeItem{Architected an \textbf{agentic RAG assistant} on LangGraph and Pinecone vector search that answers healthcare questions at an \textbf{85\% relevance score} with sub-8-second latency, backed by a \textbf{TruLens evaluation harness}.}
+    \resumeItemListEnd
+  \resumeProjectHeading
+    {\href{https://github.com/vadvaith/airbnb_elt}{\textbf{\underline{Airbnb Listings ELT Pipeline}}} $|$ \emph{Snowflake, dbt, SQL, Streamlit}}{}
+    \resumeItemListStart
+      \resumeItem{Built an end-to-end \textbf{ELT pipeline} that loads \textbf{100K+ raw listings} into Snowflake and transforms them with \textbf{dbt} into clean, reusable analytics tables, powering an interactive \textbf{Streamlit dashboard}.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\sectiongap
+\section{Certifications}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \href{https://drive.google.com/file/d/1Oi2ZpJLHRhXhXOA6C09dV15fg-mTEiG0/view?usp=drive_link}{\underline{AWS Certified Cloud Practitioner (CLF-C02)}} \\
+    \href{https://drive.google.com/file/d/1SM44i0D631SXOnLMsrvoeLaPpadI8Od5/view?usp=sharing}{\underline{MCP: Hands-On with Agentic AI}} \\
+    \href{https://drive.google.com/file/d/12AZs2Dmrw3TZT5Vo1Tbqt5yVUplXwLhP/view?usp=sharing}{\underline{Analytics Fundamentals with Databricks}}
+  }}
+\end{itemize}
+
+\sectiongap
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Arizona State University}{Tempe, AZ}
+    {M.S. Computer Science, GPA: 4.0}{May 2026}
+  \resumeSubheading
+    {Manipal Academy of Higher Education}{Manipal, India}
+    {B.Tech. Computer \& Communication, GPA: 8.08}{July 2021}
+\resumeSubHeadingListEnd
+\end{document}
